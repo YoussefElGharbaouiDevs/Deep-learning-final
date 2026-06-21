@@ -112,3 +112,5 @@
 2026-06-21 18:49:25,087 INFO Epoch 03/10 | Train Loss: 4.4336  PP:    84.23 | Val Loss: 4.6335  PP:   102.87 | Grad Norm: 0.8162 | LR: 0.001000 | Elapsed: 795.0s
 2026-06-21 18:49:43,060 INFO Epoch 03/10 | Train Loss: 4.4336  PP:    84.23 | Val Loss: 4.6335  PP:   102.87 | Grad Norm: 0.8162 | LR: 0.001000 | Elapsed: 740.6s
 2026-06-21 18:50:38,358 INFO Epoch 03/10 | Train Loss: 4.4336  PP:    84.23 | Val Loss: 4.6335  PP:   102.87 | Grad Norm: 0.8162 | LR: 0.001000 | Elapsed: 653.7s
+2026-06-21 18:57:56,750 INFO Epoch 04/10 | Train Loss: 4.2714  PP:    71.62 | Val Loss: 4.5921  PP:    98.70 | Grad Norm: 0.8019 | LR: 0.001000 | Elapsed: 638.2s
+2026-06-21 18:58:08,143 INFO Epoch 04/10 | Train Loss: 4.2714  PP:    71.62 | Val Loss: 4.5921  PP:    98.70 | Grad Norm: 0.8019 | LR: 0.001000 | Elapsed: 643.9s
