@@ -1,0 +1,72 @@
+2026-05-04 17:42:44,081 INFO Starting training for custom_normal on cpu
+2026-05-04 17:42:44,426 INFO Epoch 001/100 - Train Loss: 0.6912 - Val Loss: 0.6857 - Val F1: 0.8530
+2026-05-04 17:42:45,182 INFO Epoch 010/100 - Train Loss: 0.0834 - Val Loss: 0.0699 - Val F1: 0.9765
+2026-05-04 17:42:46,153 INFO Epoch 020/100 - Train Loss: 0.0568 - Val Loss: 0.0573 - Val F1: 0.9882
+2026-05-04 17:42:47,148 INFO Epoch 030/100 - Train Loss: 0.0406 - Val Loss: 0.0587 - Val F1: 0.9765
+2026-05-04 17:42:48,126 INFO Epoch 040/100 - Train Loss: 0.0269 - Val Loss: 0.0666 - Val F1: 0.9765
+2026-05-04 17:42:49,103 INFO Epoch 050/100 - Train Loss: 0.0194 - Val Loss: 0.0765 - Val F1: 0.9765
+2026-05-04 17:42:50,283 INFO Epoch 060/100 - Train Loss: 0.0132 - Val Loss: 0.0848 - Val F1: 0.9765
+2026-05-04 17:42:51,216 INFO Epoch 070/100 - Train Loss: 0.0106 - Val Loss: 0.0884 - Val F1: 0.9765
+2026-05-04 17:42:52,184 INFO Epoch 080/100 - Train Loss: 0.0075 - Val Loss: 0.0979 - Val F1: 0.9765
+2026-05-04 17:42:53,136 INFO Epoch 090/100 - Train Loss: 0.0050 - Val Loss: 0.1021 - Val F1: 0.9765
+2026-05-04 17:42:54,116 INFO Epoch 100/100 - Train Loss: 0.0040 - Val Loss: 0.1076 - Val F1: 0.9765
+2026-05-04 17:42:54,117 INFO Training completed. Best Validation F1: 0.9882
+2026-05-04 17:42:58,297 INFO --- Test Set Evaluation ---
+2026-05-04 17:42:58,298 INFO Accuracy:  0.9884
+2026-05-04 17:42:58,298 INFO Precision: 0.9888
+2026-05-04 17:42:58,299 INFO Recall:    0.9884
+2026-05-04 17:42:58,299 INFO F1 Score:  0.9884
+2026-06-17 19:59:05,494 INFO Starting training for custom_normal on cpu
+2026-06-17 19:59:05,722 INFO Epoch 001/100 - Train Loss: 0.6912 - Val Loss: 0.6857 - Val F1: 0.8530
+2026-06-17 19:59:06,842 INFO Epoch 010/100 - Train Loss: 0.0834 - Val Loss: 0.0699 - Val F1: 0.9765
+2026-06-17 19:59:08,135 INFO Epoch 020/100 - Train Loss: 0.0568 - Val Loss: 0.0573 - Val F1: 0.9882
+2026-06-17 19:59:09,399 INFO Epoch 030/100 - Train Loss: 0.0406 - Val Loss: 0.0587 - Val F1: 0.9765
+2026-06-17 19:59:10,479 INFO Epoch 040/100 - Train Loss: 0.0269 - Val Loss: 0.0666 - Val F1: 0.9765
+2026-06-17 19:59:11,631 INFO Epoch 050/100 - Train Loss: 0.0194 - Val Loss: 0.0765 - Val F1: 0.9765
+2026-06-17 19:59:12,924 INFO Epoch 060/100 - Train Loss: 0.0132 - Val Loss: 0.0848 - Val F1: 0.9765
+2026-06-17 19:59:14,063 INFO Epoch 070/100 - Train Loss: 0.0106 - Val Loss: 0.0884 - Val F1: 0.9765
+2026-06-17 19:59:15,199 INFO Epoch 080/100 - Train Loss: 0.0075 - Val Loss: 0.0979 - Val F1: 0.9765
+2026-06-17 19:59:16,289 INFO Epoch 090/100 - Train Loss: 0.0050 - Val Loss: 0.1021 - Val F1: 0.9765
+2026-06-17 19:59:17,421 INFO Epoch 100/100 - Train Loss: 0.0040 - Val Loss: 0.1076 - Val F1: 0.9765
+2026-06-17 19:59:17,422 INFO Training completed. Best Validation F1: 0.9882
+2026-06-17 19:59:21,043 INFO --- Test Set Evaluation ---
+2026-06-17 19:59:21,044 INFO Accuracy:  0.9884
+2026-06-17 19:59:21,045 INFO Precision: 0.9888
+2026-06-17 19:59:21,046 INFO Recall:    0.9884
+2026-06-17 19:59:21,047 INFO F1 Score:  0.9884
+2026-06-18 00:08:43,837 INFO Starting training for custom_normal on cpu
+2026-06-18 00:08:43,993 INFO Epoch 001/100 - Train Loss: 0.6912 - Val Loss: 0.6857 - Val F1: 0.8530
+2026-06-18 00:08:44,896 INFO Epoch 010/100 - Train Loss: 0.0834 - Val Loss: 0.0699 - Val F1: 0.9765
+2026-06-18 00:08:45,888 INFO Epoch 020/100 - Train Loss: 0.0568 - Val Loss: 0.0573 - Val F1: 0.9882
+2026-06-18 00:08:46,979 INFO Epoch 030/100 - Train Loss: 0.0406 - Val Loss: 0.0587 - Val F1: 0.9765
+2026-06-18 00:08:47,886 INFO Epoch 040/100 - Train Loss: 0.0269 - Val Loss: 0.0666 - Val F1: 0.9765
+2026-06-18 00:08:48,836 INFO Epoch 050/100 - Train Loss: 0.0194 - Val Loss: 0.0765 - Val F1: 0.9765
+2026-06-18 00:08:49,765 INFO Epoch 060/100 - Train Loss: 0.0132 - Val Loss: 0.0848 - Val F1: 0.9765
+2026-06-18 00:08:50,675 INFO Epoch 070/100 - Train Loss: 0.0106 - Val Loss: 0.0884 - Val F1: 0.9765
+2026-06-18 00:08:51,658 INFO Epoch 080/100 - Train Loss: 0.0075 - Val Loss: 0.0979 - Val F1: 0.9765
+2026-06-18 00:08:52,616 INFO Epoch 090/100 - Train Loss: 0.0050 - Val Loss: 0.1021 - Val F1: 0.9765
+2026-06-18 00:08:53,631 INFO Epoch 100/100 - Train Loss: 0.0040 - Val Loss: 0.1076 - Val F1: 0.9765
+2026-06-18 00:08:53,632 INFO Training completed. Best Validation F1: 0.9882
+2026-06-18 00:08:54,702 INFO --- Test Set Evaluation ---
+2026-06-18 00:08:54,704 INFO Accuracy:  0.9884
+2026-06-18 00:08:54,706 INFO Precision: 0.9888
+2026-06-18 00:08:54,707 INFO Recall:    0.9884
+2026-06-18 00:08:54,708 INFO F1 Score:  0.9884
+2026-06-21 17:04:02,676 INFO Starting training for custom_normal on cpu
+2026-06-21 17:04:02,872 INFO Epoch 001/100 - Train Loss: 0.6912 - Val Loss: 0.6857 - Val F1: 0.8530
+2026-06-21 17:04:03,471 INFO Epoch 010/100 - Train Loss: 0.0834 - Val Loss: 0.0699 - Val F1: 0.9765
+2026-06-21 17:04:04,096 INFO Epoch 020/100 - Train Loss: 0.0568 - Val Loss: 0.0573 - Val F1: 0.9882
+2026-06-21 17:04:04,693 INFO Epoch 030/100 - Train Loss: 0.0406 - Val Loss: 0.0587 - Val F1: 0.9765
+2026-06-21 17:04:05,201 INFO Epoch 040/100 - Train Loss: 0.0269 - Val Loss: 0.0666 - Val F1: 0.9765
+2026-06-21 17:04:05,634 INFO Epoch 050/100 - Train Loss: 0.0194 - Val Loss: 0.0765 - Val F1: 0.9765
+2026-06-21 17:04:06,147 INFO Epoch 060/100 - Train Loss: 0.0132 - Val Loss: 0.0848 - Val F1: 0.9765
+2026-06-21 17:04:06,622 INFO Epoch 070/100 - Train Loss: 0.0106 - Val Loss: 0.0884 - Val F1: 0.9765
+2026-06-21 17:04:07,126 INFO Epoch 080/100 - Train Loss: 0.0075 - Val Loss: 0.0979 - Val F1: 0.9765
+2026-06-21 17:04:07,621 INFO Epoch 090/100 - Train Loss: 0.0050 - Val Loss: 0.1021 - Val F1: 0.9765
+2026-06-21 17:04:08,566 INFO Epoch 100/100 - Train Loss: 0.0040 - Val Loss: 0.1076 - Val F1: 0.9765
+2026-06-21 17:04:08,567 INFO Training completed. Best Validation F1: 0.9882
+2026-06-21 17:04:10,227 INFO --- Test Set Evaluation ---
+2026-06-21 17:04:10,227 INFO Accuracy:  0.9884
+2026-06-21 17:04:10,227 INFO Precision: 0.9888
+2026-06-21 17:04:10,228 INFO Recall:    0.9884
+2026-06-21 17:04:10,228 INFO F1 Score:  0.9884

@@ -1,0 +1,17 @@
+2026-06-21 17:05:26,737 INFO Training 'rnn_noclip' on cpu  | params: 1,120,187
+2026-06-21 17:05:28,776 INFO Epoch 01/1 | Train Loss: 6.3148  PP:   552.71 | Val Loss: 5.2981  PP:   199.96 | Grad Norm: 1.1071 | LR: 0.001000 | Elapsed: 2.0s
+2026-06-21 17:05:28,790 INFO Best Val Loss: 5.2981  Best PP: 199.96
+2026-06-21 18:34:09,985 INFO Training 'rnn_noclip' on cpu  | params: 380,027
+2026-06-21 18:34:18,468 INFO Epoch 01/5 | Train Loss: 7.2148  PP:  1359.35 | Val Loss: 7.1652  PP:  1293.60 | Grad Norm: 0.4516 | LR: 0.001000 | Elapsed: 8.5s
+2026-06-21 18:34:26,373 INFO Epoch 02/5 | Train Loss: 7.0846  PP:  1193.50 | Val Loss: 6.9655  PP:  1059.48 | Grad Norm: 0.5114 | LR: 0.001000 | Elapsed: 7.9s
+2026-06-21 18:34:34,553 INFO Epoch 03/5 | Train Loss: 6.8720  PP:   964.85 | Val Loss: 6.5941  PP:   730.76 | Grad Norm: 0.7874 | LR: 0.001000 | Elapsed: 8.2s
+2026-06-21 18:34:42,878 INFO Epoch 04/5 | Train Loss: 6.4244  PP:   616.72 | Val Loss: 6.1542  PP:   470.68 | Grad Norm: 1.2333 | LR: 0.001000 | Elapsed: 8.3s
+2026-06-21 18:34:51,866 INFO Epoch 05/5 | Train Loss: 5.9030  PP:   366.15 | Val Loss: 5.7732  PP:   321.57 | Grad Norm: 1.3156 | LR: 0.001000 | Elapsed: 9.0s
+2026-06-21 18:34:51,889 INFO Best Val Loss: 5.7732  Best PP: 321.57
+2026-06-21 18:36:18,793 INFO Training 'rnn_noclip' on cpu  | params: 567,680
+2026-06-21 18:38:19,308 INFO Epoch 01/5 | Train Loss: 7.0314  PP:  1131.66 | Val Loss: 5.8731  PP:   355.35 | Grad Norm: 0.8965 | LR: 0.001000 | Elapsed: 120.5s
+2026-06-21 18:39:41,895 INFO Epoch 02/5 | Train Loss: 5.3264  PP:   205.70 | Val Loss: 5.4177  PP:   225.35 | Grad Norm: 0.7454 | LR: 0.001000 | Elapsed: 82.6s
+2026-06-21 18:40:24,927 INFO Epoch 03/5 | Train Loss: 5.0585  PP:   157.36 | Val Loss: 5.3224  PP:   204.87 | Grad Norm: 0.5442 | LR: 0.001000 | Elapsed: 43.0s
+2026-06-21 18:40:57,010 INFO Epoch 04/5 | Train Loss: 4.9278  PP:   138.08 | Val Loss: 5.3121  PP:   202.77 | Grad Norm: 0.5148 | LR: 0.001000 | Elapsed: 31.6s
+2026-06-21 18:41:59,220 INFO Epoch 05/5 | Train Loss: 4.8531  PP:   128.13 | Val Loss: 5.3297  PP:   206.37 | Grad Norm: 0.5071 | LR: 0.001000 | Elapsed: 62.2s
+2026-06-21 18:41:59,221 INFO Best Val Loss: 5.3121  Best PP: 202.77

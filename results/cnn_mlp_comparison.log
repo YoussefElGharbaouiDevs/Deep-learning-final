@@ -1,0 +1,20 @@
+2026-05-04 18:06:47,551 INFO Starting training for mlp_comparison on cpu
+2026-05-04 18:07:12,276 INFO Epoch 01/3 - Train Loss: 0.2938 - Val Loss: 0.1558 - Val Acc: 0.9544
+2026-05-04 18:07:37,647 INFO Epoch 02/3 - Train Loss: 0.1210 - Val Loss: 0.1264 - Val Acc: 0.9613
+2026-05-04 18:08:02,074 INFO Epoch 03/3 - Train Loss: 0.0848 - Val Loss: 0.1116 - Val Acc: 0.9672
+2026-05-04 18:08:02,078 INFO Training completed. Best Validation Accuracy: 0.9672
+2026-05-04 18:08:06,423 INFO --- Test Set Evaluation ---
+2026-05-04 18:08:06,423 INFO Accuracy:  0.9692
+2026-05-04 18:08:06,423 INFO Precision: 0.9697
+2026-05-04 18:08:06,426 INFO Recall:    0.9692
+2026-05-04 18:08:06,426 INFO F1 Score:  0.9691
+2026-06-17 20:23:25,396 INFO Starting training for mlp_comparison on cpu
+2026-06-17 20:24:17,929 INFO Epoch 01/3 - Train Loss: 0.2938 - Val Loss: 0.1558 - Val Acc: 0.9544
+2026-06-17 20:25:08,057 INFO Epoch 02/3 - Train Loss: 0.1210 - Val Loss: 0.1264 - Val Acc: 0.9613
+2026-06-17 20:25:56,254 INFO Epoch 03/3 - Train Loss: 0.0848 - Val Loss: 0.1116 - Val Acc: 0.9672
+2026-06-17 20:25:56,259 INFO Training completed. Best Validation Accuracy: 0.9672
+2026-06-17 20:26:04,915 INFO --- Test Set Evaluation ---
+2026-06-17 20:26:04,916 INFO Accuracy:  0.9692
+2026-06-17 20:26:04,916 INFO Precision: 0.9697
+2026-06-17 20:26:04,916 INFO Recall:    0.9692
+2026-06-17 20:26:04,917 INFO F1 Score:  0.9691

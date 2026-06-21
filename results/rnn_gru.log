@@ -1,0 +1,33 @@
+2026-06-17 21:40:10,185 INFO Training 'gru' on cpu  | params: 3,947,400
+2026-06-17 21:42:42,884 INFO Epoch 01/10 | Train Loss: 5.0318  PP:   153.21 | Val Loss: 4.4856  PP:    88.73 | LR: 0.001000 | Elapsed: 152.7s
+2026-06-17 21:45:17,756 INFO Epoch 02/10 | Train Loss: 4.2761  PP:    71.96 | Val Loss: 4.1288  PP:    62.11 | LR: 0.001000 | Elapsed: 154.8s
+2026-06-17 21:47:49,745 INFO Epoch 03/10 | Train Loss: 3.8455  PP:    46.78 | Val Loss: 3.8727  PP:    48.07 | LR: 0.001000 | Elapsed: 151.9s
+2026-06-17 21:50:22,776 INFO Epoch 04/10 | Train Loss: 3.5520  PP:    34.88 | Val Loss: 3.7020  PP:    40.53 | LR: 0.001000 | Elapsed: 153.0s
+2026-06-17 21:52:18,834 INFO Epoch 05/10 | Train Loss: 3.2961  PP:    27.01 | Val Loss: 3.5978  PP:    36.52 | LR: 0.001000 | Elapsed: 116.0s
+2026-06-17 21:53:47,316 INFO Epoch 06/10 | Train Loss: 3.1123  PP:    22.47 | Val Loss: 3.5242  PP:    33.93 | LR: 0.001000 | Elapsed: 88.5s
+2026-06-17 21:55:30,151 INFO Epoch 07/10 | Train Loss: 2.9458  PP:    19.03 | Val Loss: 3.5021  PP:    33.19 | LR: 0.001000 | Elapsed: 102.8s
+2026-06-17 22:04:06,232 INFO Epoch 08/10 | Train Loss: 2.7970  PP:    16.40 | Val Loss: 3.4234  PP:    30.67 | LR: 0.001000 | Elapsed: 516.1s
+2026-06-17 22:09:17,058 INFO Epoch 09/10 | Train Loss: 2.6705  PP:    14.45 | Val Loss: 3.3490  PP:    28.47 | LR: 0.001000 | Elapsed: 310.8s
+2026-06-17 22:12:19,282 INFO Epoch 10/10 | Train Loss: 2.5506  PP:    12.81 | Val Loss: 3.3232  PP:    27.75 | LR: 0.001000 | Elapsed: 182.2s
+2026-06-17 22:12:19,332 INFO Best Val Loss: 3.3232  Best PP: 27.75
+2026-06-17 22:12:27,599 INFO BLEU (Greedy): 6.87 | BLEU (Beam): 8.38
+2026-06-21 17:05:21,946 INFO Training 'gru' on cpu  | params: 2,041,787
+2026-06-21 17:05:25,321 INFO Epoch 01/1 | Train Loss: 6.4241  PP:   616.53 | Val Loss: 5.4043  PP:   222.36 | Grad Norm: 0.8827 | LR: 0.001000 | Elapsed: 3.4s
+2026-06-21 17:05:25,341 INFO Best Val Loss: 5.4043  Best PP: 222.36
+2026-06-21 17:05:26,715 INFO BLEU (Greedy): 0.00 | BLEU (Beam): 0.00
+2026-06-21 18:31:28,982 INFO Training 'gru' on cpu  | params: 667,008
+2026-06-21 18:32:31,031 INFO Epoch 01/5 | Train Loss: 7.1392  PP:  1260.40 | Val Loss: 5.8117  PP:   334.20 | Grad Norm: 0.6651 | LR: 0.001000 | Elapsed: 62.0s
+2026-06-21 18:32:57,005 INFO Training 'gru' on cpu  | params: 479,355
+2026-06-21 18:33:08,149 INFO Epoch 01/5 | Train Loss: 7.1747  PP:  1306.01 | Val Loss: 7.1085  PP:  1222.33 | Grad Norm: 0.3496 | LR: 0.001000 | Elapsed: 11.1s
+2026-06-21 18:33:19,435 INFO Epoch 02/5 | Train Loss: 7.0959  PP:  1207.01 | Val Loss: 7.0605  PP:  1165.08 | Grad Norm: 0.3420 | LR: 0.001000 | Elapsed: 11.3s
+2026-06-21 18:33:25,753 INFO Epoch 02/5 | Train Loss: 5.2739  PP:   195.18 | Val Loss: 5.3942  PP:   220.13 | Grad Norm: 0.6808 | LR: 0.001000 | Elapsed: 54.7s
+2026-06-21 18:33:30,906 INFO Epoch 03/5 | Train Loss: 6.9732  PP:  1067.68 | Val Loss: 6.8176  PP:   913.75 | Grad Norm: 0.4586 | LR: 0.001000 | Elapsed: 11.4s
+2026-06-21 18:33:41,233 INFO Epoch 04/5 | Train Loss: 6.7336  PP:   840.18 | Val Loss: 6.3701  PP:   584.12 | Grad Norm: 0.6711 | LR: 0.001000 | Elapsed: 10.3s
+2026-06-21 18:33:59,829 INFO Epoch 05/5 | Train Loss: 6.3011  PP:   545.18 | Val Loss: 5.7822  PP:   324.47 | Grad Norm: 1.0624 | LR: 0.001000 | Elapsed: 18.6s
+2026-06-21 18:33:59,850 INFO Best Val Loss: 5.7822  Best PP: 324.47
+2026-06-21 18:34:09,947 INFO BLEU (Greedy): 0.00 | BLEU (Beam): 0.00
+2026-06-21 18:34:26,030 INFO Epoch 03/5 | Train Loss: 5.0394  PP:   154.38 | Val Loss: 5.4033  PP:   222.13 | Grad Norm: 0.4942 | LR: 0.001000 | Elapsed: 60.2s
+2026-06-21 18:35:20,105 INFO Epoch 04/5 | Train Loss: 4.9509  PP:   141.31 | Val Loss: 5.3668  PP:   214.17 | Grad Norm: 0.4741 | LR: 0.001000 | Elapsed: 54.1s
+2026-06-21 18:36:09,187 INFO Epoch 05/5 | Train Loss: 4.8740  PP:   130.84 | Val Loss: 5.3557  PP:   211.82 | Grad Norm: 0.4799 | LR: 0.001000 | Elapsed: 49.1s
+2026-06-21 18:36:09,212 INFO Best Val Loss: 5.3557  Best PP: 211.82
+2026-06-21 18:36:18,744 INFO BLEU (Greedy): 0.00 | BLEU (Beam): 0.00

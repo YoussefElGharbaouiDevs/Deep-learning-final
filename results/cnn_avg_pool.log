@@ -1,0 +1,20 @@
+2026-05-04 18:00:14,974 INFO Starting training for avg_pool on cpu
+2026-05-04 18:00:48,402 INFO Epoch 01/3 - Train Loss: 0.3398 - Val Loss: 0.1281 - Val Acc: 0.9622
+2026-05-04 18:01:21,787 INFO Epoch 02/3 - Train Loss: 0.0968 - Val Loss: 0.0888 - Val Acc: 0.9726
+2026-05-04 18:02:04,349 INFO Epoch 03/3 - Train Loss: 0.0656 - Val Loss: 0.0652 - Val Acc: 0.9809
+2026-05-04 18:02:04,356 INFO Training completed. Best Validation Accuracy: 0.9809
+2026-05-04 18:02:12,667 INFO --- Test Set Evaluation ---
+2026-05-04 18:02:12,667 INFO Accuracy:  0.9823
+2026-05-04 18:02:12,668 INFO Precision: 0.9824
+2026-05-04 18:02:12,671 INFO Recall:    0.9823
+2026-05-04 18:02:12,671 INFO F1 Score:  0.9823
+2026-06-17 20:11:40,449 INFO Starting training for avg_pool on cpu
+2026-06-17 20:12:42,509 INFO Epoch 01/3 - Train Loss: 0.3398 - Val Loss: 0.1281 - Val Acc: 0.9622
+2026-06-17 20:13:47,726 INFO Epoch 02/3 - Train Loss: 0.0968 - Val Loss: 0.0888 - Val Acc: 0.9726
+2026-06-17 20:14:53,358 INFO Epoch 03/3 - Train Loss: 0.0656 - Val Loss: 0.0652 - Val Acc: 0.9809
+2026-06-17 20:14:53,364 INFO Training completed. Best Validation Accuracy: 0.9809
+2026-06-17 20:15:02,363 INFO --- Test Set Evaluation ---
+2026-06-17 20:15:02,363 INFO Accuracy:  0.9823
+2026-06-17 20:15:02,364 INFO Precision: 0.9824
+2026-06-17 20:15:02,364 INFO Recall:    0.9823
+2026-06-17 20:15:02,365 INFO F1 Score:  0.9823

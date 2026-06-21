@@ -1,0 +1,20 @@
+2026-05-04 17:58:29,199 INFO Starting training for stride_2 on cpu
+2026-05-04 17:59:01,860 INFO Epoch 01/3 - Train Loss: 0.4321 - Val Loss: 0.1974 - Val Acc: 0.9387
+2026-05-04 17:59:33,992 INFO Epoch 02/3 - Train Loss: 0.1606 - Val Loss: 0.1250 - Val Acc: 0.9604
+2026-05-04 18:00:08,821 INFO Epoch 03/3 - Train Loss: 0.1252 - Val Loss: 0.1266 - Val Acc: 0.9611
+2026-05-04 18:00:08,825 INFO Training completed. Best Validation Accuracy: 0.9611
+2026-05-04 18:00:14,318 INFO --- Test Set Evaluation ---
+2026-05-04 18:00:14,318 INFO Accuracy:  0.9658
+2026-05-04 18:00:14,318 INFO Precision: 0.9663
+2026-05-04 18:00:14,319 INFO Recall:    0.9658
+2026-05-04 18:00:14,319 INFO F1 Score:  0.9658
+2026-06-17 20:08:50,020 INFO Starting training for stride_2 on cpu
+2026-06-17 20:09:46,328 INFO Epoch 01/3 - Train Loss: 0.4321 - Val Loss: 0.1974 - Val Acc: 0.9387
+2026-06-17 20:10:39,247 INFO Epoch 02/3 - Train Loss: 0.1606 - Val Loss: 0.1250 - Val Acc: 0.9604
+2026-06-17 20:11:31,034 INFO Epoch 03/3 - Train Loss: 0.1252 - Val Loss: 0.1266 - Val Acc: 0.9611
+2026-06-17 20:11:31,039 INFO Training completed. Best Validation Accuracy: 0.9611
+2026-06-17 20:11:39,184 INFO --- Test Set Evaluation ---
+2026-06-17 20:11:39,185 INFO Accuracy:  0.9658
+2026-06-17 20:11:39,185 INFO Precision: 0.9663
+2026-06-17 20:11:39,186 INFO Recall:    0.9658
+2026-06-17 20:11:39,186 INFO F1 Score:  0.9658

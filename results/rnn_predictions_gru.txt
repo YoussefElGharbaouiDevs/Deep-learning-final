@@ -1,0 +1,64 @@
+=== Sample Predictions (gru) ===
+
+[1]
+  SRC    : there s not much to say .
+  REF    : il n y a pas grand chose a dire .
+  GREEDY : je ne pas pas .
+  BEAM   : je est a pas .
+
+[2]
+  SRC    : tom saw something on the ground .
+  REF    : tom vit quelque chose par terre .
+  GREEDY : je ne pas pas .
+  BEAM   : je n est pas .
+
+[3]
+  SRC    : he <UNK> it to me .
+  REF    : il me l a montre .
+  GREEDY : je ne pas pas .
+  BEAM   : je est a pas .
+
+[4]
+  SRC    : have a good look at this picture .
+  REF    : regarde bien cette photo .
+  GREEDY : je ne pas pas .
+  BEAM   : je ne pas pas .
+
+[5]
+  SRC    : she <UNK> him a <UNK> .
+  REF    : elle l a <UNK> de <UNK> .
+  GREEDY : je ne pas pas .
+  BEAM   : je est a pas .
+
+[6]
+  SRC    : there s enough <UNK> for everyone .
+  REF    : il y a assez de place pour tout le monde .
+  GREEDY : je ne pas pas .
+  BEAM   : je ne pas pas .
+
+[7]
+  SRC    : she <UNK> to be late for school .
+  REF    : elle a <UNK> a arriver en retard a l ecole .
+  GREEDY : je ne pas pas .
+  BEAM   : je ne pas pas .
+
+[8]
+  SRC    : how many countries are in <UNK> ?
+  REF    : combien de pays se trouvent en <UNK> ?
+  GREEDY : je ne pas pas .
+  BEAM   : je ne pas pas .
+
+[9]
+  SRC    : why doesn t somebody do something ?
+  REF    : pourquoi personne ne fait rien ?
+  GREEDY : je ne pas pas .
+  BEAM   : je ne pas pas .
+
+[10]
+  SRC    : you re very <UNK> .
+  REF    : vous etes tres <UNK> .
+  GREEDY : je ne pas pas .
+  BEAM   : je ne pas pas .
+
+BLEU (Greedy): 0.00
+BLEU (Beam)  : 0.00

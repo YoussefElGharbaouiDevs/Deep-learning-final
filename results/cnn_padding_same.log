@@ -1,0 +1,20 @@
+2026-05-04 17:55:38,828 INFO Starting training for padding_same on cpu
+2026-05-04 17:56:16,554 INFO Epoch 01/3 - Train Loss: 0.2408 - Val Loss: 0.0857 - Val Acc: 0.9732
+2026-05-04 17:57:12,348 INFO Epoch 02/3 - Train Loss: 0.0709 - Val Loss: 0.0663 - Val Acc: 0.9803
+2026-05-04 17:58:21,528 INFO Epoch 03/3 - Train Loss: 0.0504 - Val Loss: 0.0550 - Val Acc: 0.9819
+2026-05-04 17:58:21,534 INFO Training completed. Best Validation Accuracy: 0.9819
+2026-05-04 17:58:28,072 INFO --- Test Set Evaluation ---
+2026-05-04 17:58:28,072 INFO Accuracy:  0.9833
+2026-05-04 17:58:28,073 INFO Precision: 0.9835
+2026-05-04 17:58:28,076 INFO Recall:    0.9833
+2026-05-04 17:58:28,076 INFO F1 Score:  0.9833
+2026-06-17 20:04:40,819 INFO Starting training for padding_same on cpu
+2026-06-17 20:06:02,615 INFO Epoch 01/3 - Train Loss: 0.2408 - Val Loss: 0.0857 - Val Acc: 0.9732
+2026-06-17 20:07:18,680 INFO Epoch 02/3 - Train Loss: 0.0709 - Val Loss: 0.0663 - Val Acc: 0.9803
+2026-06-17 20:08:38,734 INFO Epoch 03/3 - Train Loss: 0.0504 - Val Loss: 0.0550 - Val Acc: 0.9819
+2026-06-17 20:08:38,741 INFO Training completed. Best Validation Accuracy: 0.9819
+2026-06-17 20:08:48,226 INFO --- Test Set Evaluation ---
+2026-06-17 20:08:48,227 INFO Accuracy:  0.9833
+2026-06-17 20:08:48,228 INFO Precision: 0.9835
+2026-06-17 20:08:48,229 INFO Recall:    0.9833
+2026-06-17 20:08:48,230 INFO F1 Score:  0.9833

@@ -1,0 +1,20 @@
+2026-05-04 18:02:13,836 INFO Starting training for more_filters on cpu
+2026-05-04 18:03:17,974 INFO Epoch 01/3 - Train Loss: 0.1918 - Val Loss: 0.0905 - Val Acc: 0.9732
+2026-05-04 18:04:00,235 INFO Epoch 02/3 - Train Loss: 0.0579 - Val Loss: 0.0571 - Val Acc: 0.9829
+2026-05-04 18:04:43,236 INFO Epoch 03/3 - Train Loss: 0.0420 - Val Loss: 0.0502 - Val Acc: 0.9847
+2026-05-04 18:04:43,241 INFO Training completed. Best Validation Accuracy: 0.9847
+2026-05-04 18:04:49,674 INFO --- Test Set Evaluation ---
+2026-05-04 18:04:49,674 INFO Accuracy:  0.9868
+2026-05-04 18:04:49,675 INFO Precision: 0.9869
+2026-05-04 18:04:49,678 INFO Recall:    0.9868
+2026-05-04 18:04:49,678 INFO F1 Score:  0.9868
+2026-06-17 20:15:03,680 INFO Starting training for more_filters on cpu
+2026-06-17 20:16:17,517 INFO Epoch 01/3 - Train Loss: 0.1918 - Val Loss: 0.0905 - Val Acc: 0.9732
+2026-06-17 20:17:43,812 INFO Epoch 02/3 - Train Loss: 0.0579 - Val Loss: 0.0571 - Val Acc: 0.9829
+2026-06-17 20:19:07,565 INFO Epoch 03/3 - Train Loss: 0.0420 - Val Loss: 0.0502 - Val Acc: 0.9847
+2026-06-17 20:19:07,577 INFO Training completed. Best Validation Accuracy: 0.9847
+2026-06-17 20:19:18,515 INFO --- Test Set Evaluation ---
+2026-06-17 20:19:18,516 INFO Accuracy:  0.9868
+2026-06-17 20:19:18,517 INFO Precision: 0.9869
+2026-06-17 20:19:18,517 INFO Recall:    0.9868
+2026-06-17 20:19:18,518 INFO F1 Score:  0.9868

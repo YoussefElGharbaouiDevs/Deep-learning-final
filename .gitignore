@@ -1,0 +1,45 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Caches and checkpoints
+.ipynb_checkpoints
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Project checkpoints & local weights
+models/*.pth
+models/*.pt
+
+# Downloaded data
+data/
+data/fra-eng.zip
+data/fra.txt
+
+# Microsoft Word temp/lock files (from report editing)
+report/
+~$*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+
+# Report stuff
+# Generated reports (Word docs)
+report/*.docx
+
+src/utils/generate_report.py

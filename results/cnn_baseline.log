@@ -1,0 +1,40 @@
+2026-05-04 17:53:18,235 INFO Starting training for baseline on cpu
+2026-05-04 17:53:59,918 INFO Epoch 01/3 - Train Loss: 0.2481 - Val Loss: 0.0864 - Val Acc: 0.9740
+2026-05-04 17:54:54,253 INFO Epoch 02/3 - Train Loss: 0.0707 - Val Loss: 0.0704 - Val Acc: 0.9798
+2026-05-04 17:55:29,090 INFO Epoch 03/3 - Train Loss: 0.0507 - Val Loss: 0.0566 - Val Acc: 0.9832
+2026-05-04 17:55:29,096 INFO Training completed. Best Validation Accuracy: 0.9832
+2026-05-04 17:55:34,846 INFO --- Test Set Evaluation ---
+2026-05-04 17:55:34,846 INFO Accuracy:  0.9870
+2026-05-04 17:55:34,847 INFO Precision: 0.9871
+2026-05-04 17:55:34,849 INFO Recall:    0.9870
+2026-05-04 17:55:34,849 INFO F1 Score:  0.9870
+2026-06-17 20:00:52,157 INFO Starting training for baseline on cpu
+2026-06-17 20:02:12,689 INFO Epoch 01/3 - Train Loss: 0.2481 - Val Loss: 0.0864 - Val Acc: 0.9740
+2026-06-17 20:03:14,585 INFO Epoch 02/3 - Train Loss: 0.0707 - Val Loss: 0.0704 - Val Acc: 0.9798
+2026-06-17 20:04:23,031 INFO Epoch 03/3 - Train Loss: 0.0507 - Val Loss: 0.0566 - Val Acc: 0.9832
+2026-06-17 20:04:23,037 INFO Training completed. Best Validation Accuracy: 0.9832
+2026-06-17 20:04:35,465 INFO --- Test Set Evaluation ---
+2026-06-17 20:04:35,466 INFO Accuracy:  0.9870
+2026-06-17 20:04:35,467 INFO Precision: 0.9871
+2026-06-17 20:04:35,468 INFO Recall:    0.9870
+2026-06-17 20:04:35,469 INFO F1 Score:  0.9870
+2026-06-18 00:25:24,178 INFO Starting training for baseline on cpu
+2026-06-18 00:26:00,232 INFO Epoch 01/3 - Train Loss: 0.2481 - Val Loss: 0.0864 - Val Acc: 0.9740
+2026-06-18 00:26:38,990 INFO Epoch 02/3 - Train Loss: 0.0707 - Val Loss: 0.0704 - Val Acc: 0.9798
+2026-06-18 00:27:17,191 INFO Epoch 03/3 - Train Loss: 0.0507 - Val Loss: 0.0566 - Val Acc: 0.9832
+2026-06-18 00:27:17,195 INFO Training completed. Best Validation Accuracy: 0.9832
+2026-06-18 00:27:23,664 INFO --- Test Set Evaluation ---
+2026-06-18 00:27:23,665 INFO Accuracy:  0.9870
+2026-06-18 00:27:23,666 INFO Precision: 0.9871
+2026-06-18 00:27:23,666 INFO Recall:    0.9870
+2026-06-18 00:27:23,666 INFO F1 Score:  0.9870
+2026-06-18 00:28:05,592 INFO Starting training for baseline on cpu
+2026-06-18 00:28:47,287 INFO Epoch 01/3 - Train Loss: 0.2481 - Val Loss: 0.0864 - Val Acc: 0.9740
+2026-06-18 00:29:27,862 INFO Epoch 02/3 - Train Loss: 0.0707 - Val Loss: 0.0704 - Val Acc: 0.9798
+2026-06-18 00:30:05,554 INFO Epoch 03/3 - Train Loss: 0.0507 - Val Loss: 0.0566 - Val Acc: 0.9832
+2026-06-18 00:30:05,558 INFO Training completed. Best Validation Accuracy: 0.9832
+2026-06-18 00:30:12,179 INFO --- Test Set Evaluation ---
+2026-06-18 00:30:12,180 INFO Accuracy:  0.9870
+2026-06-18 00:30:12,180 INFO Precision: 0.9871
+2026-06-18 00:30:12,180 INFO Recall:    0.9870
+2026-06-18 00:30:12,181 INFO F1 Score:  0.9870

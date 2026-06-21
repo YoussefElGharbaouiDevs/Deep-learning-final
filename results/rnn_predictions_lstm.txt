@@ -1,0 +1,64 @@
+=== Sample Predictions (lstm) ===
+
+[1]
+  SRC    : this <UNK> <UNK> out every <UNK> .
+  REF    : ce <UNK> <UNK> tous les <UNK> .
+  GREEDY : je je .
+  BEAM   : je .
+
+[2]
+  SRC    : you need a <UNK> .
+  REF    : il te faut une <UNK> de jeu .
+  GREEDY : je je .
+  BEAM   : je .
+
+[3]
+  SRC    : we haven t caught the <UNK> <UNK> .
+  REF    : nous n avons pas encore attrape le <UNK> .
+  GREEDY : je je .
+  BEAM   : je .
+
+[4]
+  SRC    : my father is busy as a <UNK> every day .
+  REF    : mon pere est chaque jour <UNK> <UNK> une <UNK> .
+  GREEDY : je je .
+  BEAM   : je .
+
+[5]
+  SRC    : do you have a <UNK> ?
+  REF    : tu as un <UNK> ?
+  GREEDY : je je .
+  BEAM   : je .
+
+[6]
+  SRC    : i thought you d never ask .
+  REF    : je pensais que tu ne le <UNK> jamais .
+  GREEDY : je je .
+  BEAM   : je .
+
+[7]
+  SRC    : it s <UNK> to <UNK> at anyone .
+  REF    : c est <UNK> de <UNK> les <UNK> du doigt .
+  GREEDY : je je .
+  BEAM   : je .
+
+[8]
+  SRC    : he stayed in <UNK> for a time .
+  REF    : il est reste a <UNK> pendant un moment .
+  GREEDY : je je .
+  BEAM   : je .
+
+[9]
+  SRC    : i wonder why he was <UNK> .
+  REF    : je me demande pourquoi il etait <UNK> .
+  GREEDY : je je .
+  BEAM   : je .
+
+[10]
+  SRC    : i ve been <UNK> .
+  REF    : je fus mal <UNK> .
+  GREEDY : je je .
+  BEAM   : je .
+
+BLEU (Greedy): 0.00
+BLEU (Beam)  : 0.00
