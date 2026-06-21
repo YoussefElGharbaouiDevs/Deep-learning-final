@@ -21,13 +21,13 @@ env.bak/
 venv.bak/
 
 # Project checkpoints & local weights
-models/*.pth
-models/*.pt
+# models/*.pth
+# models/*.pt
 
 # Downloaded data
-data/
-data/fra-eng.zip
-data/fra.txt
+# data/
+# data/fra-eng.zip
+# data/fra.txt
 
 # Microsoft Word temp/lock files (from report editing)
 report/
